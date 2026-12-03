@@ -9,9 +9,11 @@ const CIAN_TEXTOS = {
     'meta.titulo.inicio': 'CIAN Robotics',
     'meta.titulo.cursos': 'Cursos y kits | CIAN Robotics',
     'meta.titulo.nosotros': 'Nosotros | CIAN Robotics',
+    'meta.titulo.regalos': 'Regalos sorpresa | CIAN Robotics',
     'nav.principal': 'Principal',
     'nav.cursos': 'Cursos y kits',
     'nav.nosotros': 'Nosotros',
+    'nav.regalos': 'Regalos sorpresa',
     'nav.idioma': 'Cambiar idioma',
     'logo.alt': 'Logotipo de CIAN Robotics',
     'footer.derechos': '© 2025 CIAN Robotics - Todos los derechos reservados.',
@@ -85,7 +87,20 @@ const CIAN_TEXTOS = {
     'nosotros.redes.texto': 'Compartimos proyectos, avances y tutoriales en nuestras redes. Para compras o dudas, escríbenos por WhatsApp.',
     'nosotros.redes.whatsapp': 'WhatsApp',
     'nosotros.redes.instagram': 'Instagram',
-    'nosotros.redes.tiktok': 'TikTok'
+    'nosotros.redes.tiktok': 'TikTok',
+
+    // Regalos sorpresa (calendario navideño)
+    'regalos.hero.titulo': 'Regalos sorpresa',
+    'regalos.hero.texto': 'Del 1 al 24 de diciembre abrimos un plano CAD de regalo cada día.',
+    'regalos.intro': 'Cada día se abre una caja con los archivos de uno de nuestros inventos: piezas para imprimir en 3D, planos para corte láser y ensambles de SolidWorks. Descárgalos gratis, constrúyelos y compártenos lo que hiciste.',
+    'regalos.dia': 'Día {n}',
+    'regalos.nuevo': '¡Nuevo hoy!',
+    'regalos.descargar': 'Descargar ZIP ({tam})',
+    'regalos.cerrado': 'Esta caja se abre ese día.',
+    'regalos.envolviendo': 'Estamos terminando de envolverlo: vuelve en un rato.',
+    'regalos.proximo': 'El regalo del día {n} se abre en {h} h {m} min',
+    'regalos.fin': '¡Feliz Navidad! Ya están abiertos los 24 regalos.',
+    'regalos.legal': 'Los diseños de CIAN Robotics son para uso personal y educativo; no se permite su venta. Los regalos de otros autores conservan su licencia original, incluida dentro del ZIP.',
   },
 
   en: {
@@ -93,9 +108,11 @@ const CIAN_TEXTOS = {
     'meta.titulo.inicio': 'CIAN Robotics',
     'meta.titulo.cursos': 'Courses & kits | CIAN Robotics',
     'meta.titulo.nosotros': 'About us | CIAN Robotics',
+    'meta.titulo.regalos': 'Surprise gifts | CIAN Robotics',
     'nav.principal': 'Home',
     'nav.cursos': 'Courses & kits',
     'nav.nosotros': 'About us',
+    'nav.regalos': 'Surprise gifts',
     'nav.idioma': 'Change language',
     'logo.alt': 'CIAN Robotics logo',
     'footer.derechos': '© 2025 CIAN Robotics - All rights reserved.',
@@ -169,7 +186,20 @@ const CIAN_TEXTOS = {
     'nosotros.redes.texto': 'We share projects, progress and tutorials on our social media. For purchases or questions, message us on WhatsApp.',
     'nosotros.redes.whatsapp': 'WhatsApp',
     'nosotros.redes.instagram': 'Instagram',
-    'nosotros.redes.tiktok': 'TikTok'
+    'nosotros.redes.tiktok': 'TikTok',
+
+    // Surprise gifts (Christmas calendar)
+    'regalos.hero.titulo': 'Surprise gifts',
+    'regalos.hero.texto': 'From December 1 to 24 we unwrap a free CAD design every day.',
+    'regalos.intro': 'Every day a new box opens with the files of one of our inventions: 3D-printable parts, laser-cut plans and SolidWorks assemblies. Download them for free, build them and show us what you made.',
+    'regalos.dia': 'Day {n}',
+    'regalos.nuevo': 'New today!',
+    'regalos.descargar': 'Download ZIP ({tam})',
+    'regalos.cerrado': 'This box opens on that day.',
+    'regalos.envolviendo': 'We are still wrapping it: check back in a little while.',
+    'regalos.proximo': 'The day {n} gift opens in {h} h {m} min',
+    'regalos.fin': 'Merry Christmas! All 24 gifts are open.',
+    'regalos.legal': 'CIAN Robotics designs are for personal and educational use; they may not be sold. Gifts by other authors keep their original license, included inside the ZIP.',
   }
 };
 

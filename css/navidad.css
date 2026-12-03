@@ -1,0 +1,322 @@
+/* =====================================================================
+   Temporada navideña 2026 (se apaga sola al terminar el 25 de diciembre)
+   - Pestaña "Regalos sorpresa" con forma de regalo
+   - Copos de nieve y renos pequeños (js/navidad.js)
+   - Calendario de regalos (regalos.html)
+   ===================================================================== */
+:root {
+  --navidad-rojo: #c8102e;
+  --navidad-rojo-oscuro: #9d0b23;
+  --navidad-oro: #f2c14e;
+}
+
+/* ---------- Pestaña con forma de regalo ---------- */
+.navegacion-principal a.nav-regalos {
+  background-color: var(--navidad-rojo);
+  /* listón vertical dorado */
+  background-image: linear-gradient(90deg, transparent 1.6rem, var(--navidad-oro) 1.6rem,
+    var(--navidad-oro) calc(1.6rem + 7px), transparent calc(1.6rem + 7px));
+  padding-left: 3.4rem;
+  margin-top: 1.2rem;
+  box-shadow: inset 0 0 0 3px var(--navidad-oro), 0 3px 8px rgba(0, 0, 0, 0.25);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55);
+  /* "rotate"/"translate" no chocan con el "transform" que pone animations.js */
+  animation: regalo-agitar 3.2s ease-in-out infinite;
+}
+
+/* moño */
+.navegacion-principal a.nav-regalos::before {
+  content: "";
+  position: absolute;
+  left: calc(1.6rem + 3.5px);
+  top: -13px;
+  width: 30px;
+  height: 16px;
+  transform: translateX(-50%);
+  background:
+    radial-gradient(ellipse at 25% 60%, var(--navidad-oro) 0 45%, transparent 47%),
+    radial-gradient(ellipse at 75% 60%, var(--navidad-oro) 0 45%, transparent 47%);
+}
+
+.navegacion-principal a.nav-regalos:hover,
+.navegacion-principal a.nav-regalos[aria-current="page"] {
+  background-color: var(--navidad-rojo-oscuro);
+  color: var(--color_blanco);
+}
+
+@keyframes regalo-agitar {
+  0%, 70%, 100% { translate: 0 0; rotate: 0deg; }
+  74% { translate: 0 -4px; rotate: -4deg; }
+  78% { translate: 0 0; rotate: 4deg; }
+  82% { translate: 0 -3px; rotate: -3deg; }
+  86% { translate: 0 0; rotate: 2deg; }
+  90% { rotate: 0deg; }
+}
+
+/* ---------- Copos de nieve ---------- */
+.copo {
+  position: fixed;
+  top: -2rem;
+  z-index: 50;
+  color: #fff;
+  text-shadow: 0 0 3px rgba(0, 72, 82, 0.6);
+  pointer-events: none;
+  user-select: none;
+  animation: copo-caer linear infinite;
+}
+
+@keyframes copo-caer {
+  to { transform: translateY(110vh) rotate(360deg); }
+}
+
+/* ---------- Renos ---------- */
+header { position: relative; }
+
+.reno-encabezado {
+  position: absolute;
+  right: 1.2rem;
+  bottom: 0.2rem;
+  font-size: 1.8rem;
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+footer { position: relative; overflow: hidden; }
+
+.renos-pie {
+  position: absolute;
+  top: 0.2rem;
+  left: 0;
+  font-size: 1.4rem;
+  white-space: nowrap;
+  opacity: 0.8;
+  pointer-events: none;
+  animation: renos-cruzar 38s linear infinite;
+}
+
+@keyframes renos-cruzar {
+  from { transform: translateX(-12rem); }
+  to { transform: translateX(100vw); }
+}
+
+/* ---------- Página de regalos ---------- */
+.hero-regalos {
+  background: linear-gradient(135deg, var(--color_midnight_green), var(--color_teal));
+}
+
+.regalos-intro {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 2rem 0;
+  text-align: center;
+  font-size: 1.8rem;
+  line-height: 1.5;
+}
+
+.regalos-intro .regalos-proximo {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.6rem;
+  border-radius: 999px;
+  background: var(--navidad-rojo);
+  color: #fff;
+  font-weight: bold;
+}
+
+.calendario {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 2rem 5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 2.4rem;
+}
+
+.dia {
+  position: relative;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(4, 4, 4, 0.1);
+  overflow: hidden;
+  border-top: 6px solid var(--navidad-rojo);
+  display: flex;
+  flex-direction: column;
+}
+
+.dia:nth-child(even) { border-top-color: var(--color_teal); }
+
+.dia-num {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 1;
+  background: var(--color_midnight_green);
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.3rem 1.1rem;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.dia-nuevo {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 1;
+  background: var(--navidad-rojo);
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.3rem 1.1rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.dia-imagen {
+  width: 100%;
+  height: 210px;
+  object-fit: contain;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.dia-info {
+  padding: 1.4rem 1.6rem 1.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  flex: 1;
+}
+
+.dia-tipo {
+  font-size: 1.3rem;
+  color: var(--color_teal);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.dia-titulo {
+  margin: 0;
+  font-size: 1.9rem;
+  color: var(--color_gunmetal);
+}
+
+.dia-desc {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.45;
+}
+
+.dia-credito {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #555;
+}
+
+.btn-descargar {
+  margin-top: auto;
+  align-self: flex-start;
+  display: inline-block;
+  background: var(--color_teal);
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.5rem;
+  border-radius: 999px;
+  padding: 0.9rem 2rem;
+  transition: background-color 0.2s ease;
+}
+
+.btn-descargar:hover { background: var(--color_midnight_green); }
+
+.btn-descargar:focus-visible {
+  outline: 3px solid var(--color_gunmetal);
+  outline-offset: 2px;
+}
+
+/* Día cerrado: una caja de regalo */
+.dia-cerrado {
+  align-items: center;
+  justify-content: center;
+  min-height: 330px;
+  background: linear-gradient(180deg, #fff, #f3f8f8);
+  text-align: center;
+}
+
+.caja {
+  position: relative;
+  width: 110px;
+  height: 90px;
+  margin: 2rem auto 1.6rem;
+  background: var(--navidad-rojo);
+  border-radius: 6px;
+  background-image:
+    linear-gradient(90deg, transparent 46px, var(--navidad-oro) 46px, var(--navidad-oro) 64px, transparent 64px);
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.08);
+}
+
+.dia:nth-child(even) .caja { background-color: var(--color_teal); }
+
+.caja::before {           /* tapa */
+  content: "";
+  position: absolute;
+  left: -8px;
+  right: -8px;
+  top: -22px;
+  height: 24px;
+  border-radius: 5px;
+  background: inherit;
+  background-image:
+    linear-gradient(90deg, transparent 54px, var(--navidad-oro) 54px, var(--navidad-oro) 72px, transparent 72px);
+}
+
+.caja::after {            /* moño */
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -46px;
+  width: 56px;
+  height: 28px;
+  transform: translateX(-50%);
+  background:
+    radial-gradient(ellipse at 25% 60%, var(--navidad-oro) 0 45%, transparent 47%),
+    radial-gradient(ellipse at 75% 60%, var(--navidad-oro) 0 45%, transparent 47%);
+}
+
+.dia-cerrado .dia-fecha {
+  font-size: 1.7rem;
+  font-weight: bold;
+  color: var(--color_gunmetal);
+  margin: 0;
+}
+
+.dia-cerrado .dia-nota {
+  font-size: 1.4rem;
+  color: #555;
+  margin: 0.4rem 1.6rem 1.6rem;
+}
+
+.dia-hoy .caja { animation: regalo-agitar 3.2s ease-in-out infinite; }
+
+.regalos-nota-legal {
+  max-width: 900px;
+  margin: 0 auto 4rem;
+  padding: 0 2rem;
+  font-size: 1.4rem;
+  color: #555;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .navegacion-principal a.nav-regalos { margin-top: 1.4rem; }
+  .reno-encabezado { display: none; }
+  .calendario { grid-template-columns: 1fr; }
+}
+
+/* Sin animaciones si la persona lo pidió en su sistema */
+@media (prefers-reduced-motion: reduce) {
+  .navegacion-principal a.nav-regalos,
+  .dia-hoy .caja,
+  .renos-pie { animation: none; }
+  .copo { display: none; }
+}
