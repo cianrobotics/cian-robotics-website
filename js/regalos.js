@@ -1,6 +1,6 @@
 // Calendario de "Regalos sorpresa": 24 cajas, una por día del 1 al 24 de diciembre de 2026.
-// Los regalos abiertos vienen de regalos/publicados.js (window.CIAN_REGALOS), que se actualiza
-// un día a la vez: los archivos de los días que faltan todavía no están en el sitio.
+// Los regalos vienen de regalos/publicados.js (window.CIAN_REGALOS); cada caja se abre
+// hasta que llega su día (medianoche de la Ciudad de México).
 (function () {
   const ANIO = 2026;
   const DIAS = 24;
