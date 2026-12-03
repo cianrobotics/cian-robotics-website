@@ -20,7 +20,7 @@ const CIAN_TEXTOS = {
     'whatsapp.flotante': 'Escríbenos por WhatsApp',
 
     // Principal
-    'hero.titulo': 'Automatización Inteligente para la Industria',
+    'hero.titulo': 'Creamos robots para intentar ser libres',
     'hero.texto': 'CIAN Robotics: haciendo la automatización más fácil y eficiente.',
     'inicio.objetivos.titulo': 'Objetivos y Visión',
     'inicio.objetivos.h3': 'Objetivos',
@@ -97,6 +97,8 @@ const CIAN_TEXTOS = {
     'regalos.nuevo': '¡Nuevo hoy!',
     'regalos.descargar': 'Descargar ZIP ({tam})',
     'regalos.cerrado': 'Esta caja se abre ese día.',
+    'regalos.listo': '¡Ya puedes abrirlo!',
+    'regalos.abrir': '🎁 Abrir regalo',
     'regalos.envolviendo': 'Estamos terminando de envolverlo: vuelve en un rato.',
     'regalos.proximo': 'El regalo del día {n} se abre en {h} h {m} min',
     'regalos.fin': '¡Feliz Navidad! Ya están abiertos los 24 regalos.',
@@ -119,7 +121,7 @@ const CIAN_TEXTOS = {
     'whatsapp.flotante': 'Message us on WhatsApp',
 
     // Home
-    'hero.titulo': 'Smart Automation for Industry',
+    'hero.titulo': 'We build robots to try to be free',
     'hero.texto': 'CIAN Robotics: making automation easier and more efficient.',
     'inicio.objetivos.titulo': 'Goals and Vision',
     'inicio.objetivos.h3': 'Goals',
@@ -196,6 +198,8 @@ const CIAN_TEXTOS = {
     'regalos.nuevo': 'New today!',
     'regalos.descargar': 'Download ZIP ({tam})',
     'regalos.cerrado': 'This box opens on that day.',
+    'regalos.listo': 'Ready to open!',
+    'regalos.abrir': '🎁 Open gift',
     'regalos.envolviendo': 'We are still wrapping it: check back in a little while.',
     'regalos.proximo': 'The day {n} gift opens in {h} h {m} min',
     'regalos.fin': 'Merry Christmas! All 24 gifts are open.',
