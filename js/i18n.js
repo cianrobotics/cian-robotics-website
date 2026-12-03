@@ -20,7 +20,7 @@ const CIAN_TEXTOS = {
     'whatsapp.flotante': 'Escríbenos por WhatsApp',
 
     // Principal
-    'hero.titulo': 'Automatización Inteligente para la Industria',
+    'hero.titulo': 'Creamos robots para intentar ser libres',
     'hero.texto': 'CIAN Robotics: haciendo la automatización más fácil y eficiente.',
     'inicio.objetivos.titulo': 'Objetivos y Visión',
     'inicio.objetivos.h3': 'Objetivos',
@@ -121,7 +121,7 @@ const CIAN_TEXTOS = {
     'whatsapp.flotante': 'Message us on WhatsApp',
 
     // Home
-    'hero.titulo': 'Smart Automation for Industry',
+    'hero.titulo': 'We build robots to try to be free',
     'hero.texto': 'CIAN Robotics: making automation easier and more efficient.',
     'inicio.objetivos.titulo': 'Goals and Vision',
     'inicio.objetivos.h3': 'Goals',
